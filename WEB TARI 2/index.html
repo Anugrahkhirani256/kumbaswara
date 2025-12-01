@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KUMBASWARA 2025</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Poppins', sans-serif;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+
+        background-image:
+            url('foto/bg.png'),
+            linear-gradient(160deg, #6a3c24, #8b5635, #5b331d);
+        background-size: cover;
+        background-attachment: fixed;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 450px;
+        background: rgba(255, 245, 230, 0.88);
+        backdrop-filter: blur(8px);
+        border-radius: 22px;
+        padding: 40px 30px;
+        text-align: center;
+        border: 1px solid rgba(255,255,255,0.3);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.35),
+                    inset 0 3px 5px rgba(255,255,255,0.7);
+    }
+
+    .logo {
+        width: 170px;     /* ⬅ DIBESARKAN */
+        margin-bottom: 25px;
+        filter: drop-shadow(0 3px 5px rgba(0,0,0,0.25));
+    }
+
+    h1 {
+        font-family: 'Playfair Display', serif;
+        font-size: 34px;
+        color: #6D3F23;
+        font-weight: 700;
+        letter-spacing: 2px;
+        margin-bottom: 5px;
+    }
+
+    h2 {
+        font-family: 'Playfair Display', serif;
+        font-size: 20px;
+        color: #6D3F23;
+        opacity: 0.9;
+        margin-bottom: 25px;
+    }
+
+    .btn {
+        display: block;
+        padding: 14px;
+        margin: 14px 0;
+        border-radius: 16px;
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: 600;
+        background: linear-gradient(180deg, #f9e7c0, #e4c89c);
+        color: #5a3921;
+        border: 2px solid #d8b790;
+        box-shadow:
+            0 6px 15px rgba(0,0,0,0.25),
+            inset 0 2px 3px rgba(255,255,255,0.7);
+        transition: 0.25s ease;
+    }
+
+    .btn:hover {
+        transform: translateY(-4px);
+        box-shadow:
+            0 10px 25px rgba(0,0,0,0.35),
+            inset 0 2px 3px rgba(255,255,255,0.7);
+    }
+
+    /* SOSMED */
+    .sosmed {
+        margin-top: 25px;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .sosmed img {
+        width: 32px;
+        filter: drop-shadow(0 3px 4px rgba(0,0,0,0.3));
+        transition: 0.3s;
+    }
+
+    .sosmed img:hover {
+        transform: scale(1.12);
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LOGO TIDAK KLIKABLE -->
+    <img src="foto/logo.png" class="logo" alt="Logo Kumbaswara">
+
+    <h1>KUMBASWARA</h1>
+    <h2>2025</h2>
+
+    <a href="juknis.html" class="btn">Juknis Perlombaan</a>
+    <a href="formulir.html" class="btn">Formulir Pendaftaran</a>
+    <a href="kontak.html" class="btn">Kontak Panitia</a>
+
+    <!-- SOSMED -->
+    <div class="sosmed">
+        <a href="https://www.instagram.com/kumbaswara?igsh=ZTVqdzR3M3ZydWxk " target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram">
+        </a>
+
+        <a href="https://www.tiktok.com/@kumbangutm?_r=1&_t=ZS-91puyWVwPy9" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png" alt="TikTok">
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>
